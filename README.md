@@ -5,6 +5,10 @@
   <a href="https://arxiv.org/abs/2610.31592">[Paper]</a>
 </p>
 
+<p align="center">
+  🎉 <strong>Prior-Consistent DAPS has been accepted to ICLR 2027!</strong>
+</p>
+
 ![PC-DAPS teaser](README.assets/pcdaps_teaser.gif)
 
 PC-DAPS runs DAPS on a bag of particles per measurement, approximates the denoising posterior with a Gaussian mixture
